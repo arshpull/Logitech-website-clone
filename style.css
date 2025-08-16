@@ -1,0 +1,138 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+}
+.headrow1{
+    /* width: 1440px; */
+    margin: auto;
+    height: 50px;
+    display: flex;
+    justify-content:flex-end;
+    align-items: center;
+    gap: 40px;
+    padding: 0px 128px;
+    background-color:rgb(238 238 238);
+}
+.headrow1-2{
+    display:flex ;
+    gap: 20px;
+
+}
+ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.headrow2{
+    display: flex;
+    justify-content: space-between;
+    /* max-width: 1280px;
+    margin: auto; */
+    padding: 0px 130px;
+    height: 65px;
+    align-items: center;
+
+}
+.right{
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+.left{
+    display: flex;
+    gap: 60px;
+    font-size: 20px;
+    align-items: center;
+}
+.usercart{
+    display: flex;
+    gap: 30px;
+}
+.s{
+    display:flex ;
+    align-items: center;
+    background-color: rgb(228, 228, 228);
+    border-radius: 20px;
+    border: 1px solid rgb(255, 255, 255);
+    height: 30px;
+    background-image: transparent;
+    padding: 10px;
+}
+.s>input{
+    border: none;
+    background-color: rgb(228, 228, 228);
+}
+i{
+    color: rgb(24, 19, 19);
+}
+.ribbon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40px;
+    background-color: rgb(214 245 240);
+    gap: 10px;
+}
+.ribbon>b{
+    height: 20px;
+    border-right: 1px solid black;
+    padding-right: 10px;
+    font-size: 20px;
+    font-weight: 800;
+    
+}
+.ribbon>a{
+    color: black;
+}
+.banner{
+    /* height: 600px;
+    width: 400px; */
+    height: 100vh;
+    background-image: url(./background-image.webp);
+    background-repeat: no-repeat;
+    /* overflow: hidden;
+    background-size: contain; */
+    /* display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items:start;
+    padding: 80px; */
+
+}
+.leftitem{
+    width: 1000px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    justify-content: space-between;
+} 
+h1{
+    font-size: 78px;
+    color: aliceblue;
+}
+p{
+    margin: 10px 0px;
+    font-size: 25px;
+    color: aliceblue;
+}
+.ribbonbutton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #00fdcf;
+    background-color: #00fdcf;
+    border-radius: 20px;
+    height: 40px;
+    width: 120px;
+    padding: 10px;
+}
+.ribbonbutton>button{
+    border: none;
+    background-color: #00fdcf;
+    font-weight: 700;
+}
